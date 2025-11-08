@@ -1,0 +1,39 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #2a2a2a;
+  color: #fff;
+}
+
+.menu4 {
+  width: 240px;
+  background: #2a2a2a;
+  padding: 10px 0;
+}
+
+.menu4 ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu4 a {
+  display: block;
+  margin: 6px 10px;
+  padding: 10px 12px;
+  background: #333;
+  border-radius: 6px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: background 0.2s ease;
+}
+
+.menu4 a:hover {
+  background: #444;
+}
+
+.menu4 a.active {
+  background: #111;
+}
+
